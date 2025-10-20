@@ -1,0 +1,133 @@
+.about-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  background: url(https://i.pinimg.com/originals/6c/53/f9/6c53f9430d44f1d2abb03a9ea9164677.gif);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+}
+
+.about-card {
+  display: flex;
+  flex-direction: row;
+  border: 10px solid hotpink;
+  border-radius: 30px;
+  padding: 30px;
+  width: 65%;
+  height: 50vh;
+  background: url(https://i.pinimg.com/originals/ca/14/0b/ca140b9633386cf8623864b56bc79f63.gif);
+  margin: 50px auto;
+  align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+}
+
+@keyframes mikuSpin{
+  from{ transform:rotate(0deg); }
+  to{ transform:rotate(-360deg); }
+}
+
+.about-image {
+  width: 35vh;
+  height: 35vh;
+  border: 5px solid hotpink;
+  border-radius: 50%;
+  animation: mikuSpin 7s infinite linear;
+  margin-right: 20px;
+}
+
+.about-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  padding: 15px;
+  color: white;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 0, 255, 0.3),
+    rgba(0, 255, 255, 0.3),
+    rgba(255, 255, 0, 0.3)
+  );
+  background-size: 200% 200%;
+  animation: fondoInfo 6s ease-in-out infinite alternate;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+  box-sizing: border-box;
+}
+
+@keyframes fondoInfo {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.about-name {
+  font-size: 3rem;
+  color: #00ffff;
+  text-shadow: 3px 3px #ff00ff;
+  animation: example 3s infinite;
+  margin-top: 0;
+}
+
+@keyframes example {
+  0% {
+    color: #ff00ff;
+  }
+  20% {
+    color: #0099ff;
+  }
+  40% {
+    color: #00ff00;
+  }
+  60% {
+    color: #ffff00;
+  }
+  80% {
+    color: #ff9900;
+  }
+  100% {
+    color: #ff0000;
+  }
+}
+
+.about-role {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.about-desc {
+  margin-top: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  border-radius: 15px;
+  border: 3px solid cyan;
+  color: #fff;
+  font-style: italic;
+  width: 90%;
+}
+
+.about-email {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff00ff, #00ffff, #ffcc00);
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  width: 89%;
+}
